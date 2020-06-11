@@ -11,4 +11,6 @@ https://github.com/open-austin/BASTA-tfwa/pull/22
 
 ### Are organizers assigned specific tenants, or do they have "global" access to all tenants?
 
-### How do organizers triage information? Do they operate on a most recent photo/data basis?
+Organizers are assigned to a property and work with a tenants association with a property, however any organizer can access any image.
+
+### How do organizers triage information? Do they operate on a most recent photo/data basis? Are all images actionable items?
